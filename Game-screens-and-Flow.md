@@ -2,11 +2,11 @@
 Upon launching the game, the user will be greeted with the following splash screen.
 
 ## Intro screen
-![Intro screen](https://imgur.com/a/eKau5Mu)
+![Intro screen](https://imgur.com/2FBjoly)
 The intro screen will be simple, it will prompt the user to press the start button to get the game loaded into the main menu
 
 ## Main menu
-![Main menu](https://imgur.com/a/VtF4lNJ)
+![Main menu](https://imgur.com/2bmwQqd)
 The main menu consist of four options.
 
 ### 1. New game
