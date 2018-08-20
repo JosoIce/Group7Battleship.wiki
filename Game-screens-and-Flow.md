@@ -11,18 +11,6 @@ The intro screen will be simple, it will prompt the user to press the start butt
 
 The main menu consist of four options.
 
-### 1. New game
-The game will start, creating a new fresh new game file for the player. The player will now start playing the game fresh from start.
-
-### 2. Load game
-The game will load from last saved checkpoint. The player will continue from middle of the battle, starting from where they last left off.
-
-### 3. Settings
-In here, players will be able to customize the game to their preference. There will be multiple customization options such as sounds, controls, difficulty and much more.
-
-### 4. Exit
-The game will exit when the user clicks on this button.
-
 ## Gameplay
 
 ![Gameplay](https://i.imgur.com/dMMu38j.png)
