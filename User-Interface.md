@@ -18,4 +18,4 @@ The game will exit when the user clicks on this button.
 
 ## Gameplay
 
-The game are based on clicking with their mouse only. The player's ships are indicated with light blue squares allocated in the boxes. When the opponent hits a square on their side, it will display it as a red filled square on the player's side as well. 
+The game are based on players clicking with their mouse button only. The player's ships are indicated with light blue squares allocated in the boxes. When the opponent hits a square on their side, it will display it as a red filled square on the player's side as well. 
