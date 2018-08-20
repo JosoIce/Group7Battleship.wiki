@@ -23,4 +23,13 @@ In here, players will be able to customize the game to their preference. There w
 ### 4. Exit
 The game will exit when the user clicks on this button.
 
+## Gameplay
+
+![Gameplay](https://i.imgur.com/dMMu38j.png)
+
+The image is a prototype of the final product of the project. The player's ships are indicated with light blue squares allocated in the boxes. When the opponent hits a square on their side, it will display it as a red filled square on the player's side as well. 
+
+
+
+
 
