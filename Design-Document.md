@@ -51,11 +51,11 @@ The gameplay can be divided into two phases – initially, each player is displa
 
 After this phase is complete and the players have placed all their ships, the game “begins”. In this phase, the players can take turns taking “shots” at their opponent’s tiles. If these shots coincide with the locations of the opposing player’s ships, then the player that took the shot is made aware that this shot “hit”, and an explosion marker is placed on the ship. If the player hits all of a given ship’s tiles, this player is notified, and the ship is marked as “sunk”. When all ships on one side of the board have sunk, that player loses. 
 
-###Assets
+### Assets
 * Explosion sound on target hit 
 * Game logo 
-* Sprites 
-* Ship, top down 
+* Sprites: 
+* Ship, top down:
 * Large (3 squares) 
 * Medium (2 squares) 
 * Small (1 square) 
