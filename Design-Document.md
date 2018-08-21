@@ -46,3 +46,7 @@ The game will exit when the user clicks on this button.
 ### Gameplay
 
 The game are based on players clicking with their mouse button only. The player's ships are indicated with light blue squares allocated in the boxes. When the opponent hits a square on their side, it will display it as a red filled square on the player's side as well. 
+
+The gameplay can be divided into two phases – initially, each player is displayed a clear screen of tiles, in which they must place their ships. The player has access to multiple ships of 1, 2, and 3 tiles in length. These ships can be rotated and cannot be placed in such a way that they overlap each other. 
+
+After this phase is complete and the players have placed all their ships, the game “begins”. In this phase, the players can take turns taking “shots” at their opponent’s tiles. If these shots coincide with the locations of the opposing player’s ships, then the player that took the shot is made aware that this shot “hit”, and an explosion marker is placed on the ship. If the player hits all of a given ship’s tiles, this player is notified, and the ship is marked as “sunk”. When all ships on one side of the board have sunk, that player loses. 
