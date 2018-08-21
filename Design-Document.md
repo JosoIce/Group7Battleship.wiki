@@ -24,7 +24,7 @@ The main menu consist of four options.
 
 ![Gameplay](https://i.imgur.com/dMMu38j.png)
 
-## User Interfact
+## User Interface
 ### Intro / Splash screen
 The game will enter into the main menu when the player clicks on any button.
 
