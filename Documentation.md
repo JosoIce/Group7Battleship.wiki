@@ -1,3 +1,5 @@
+#Battleship project documentation
+
 ## Extension ideas
 * New background picture
 * New SoundTrack
