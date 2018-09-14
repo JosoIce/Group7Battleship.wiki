@@ -21,9 +21,6 @@
 
 ##Code Base
 
-
-# D6: List of files and purpose
-
 **Folder &#39;src&#39;:**
 
 **DeploymentController.vb**
