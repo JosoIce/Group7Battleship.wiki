@@ -19,7 +19,7 @@
 * Better font
 * Touchscreen support
 
-## Code Base
+## Code Base - Description
 
 **Folder &#39;src&#39;:**
 
@@ -299,3 +299,166 @@ Methods
 **TileView.vb**
 
 An enumeration of the different kinds of graphics that can be displayed on a given tile. (Sea, Miss, Ship, Hit)
+
+## Code Base - Documentation
+
+### Model folder
+
+**AIHardPlayer.vb**
+
+Documentation – Sufficient to explain the purpose of the document, and briefly describes the functions of the methods.
+
+Usefulness – True
+
+**AIMediumPlayer.vb**
+
+Documentation – Sufficient to explain the purpose of the document, and briefly describes the functions of the methods.
+
+Usefulness – True
+
+**AIOption.vb**
+
+Documentation – Does not have documentation but self-explanatory
+
+Usefulness – ?
+
+**AIPlayer.vb**
+
+Documentation – Sufficient to explain the purpose of the document, and briefly describes the functions of the methods.
+
+Usefulness – True
+
+**AttackResult.vb**
+
+Documentation – Sufficient to explain the purpose of the document, and briefly describes the functions of the methods.
+
+Usefulness – True
+
+**TileView.vb**
+
+Documentation – Sufficient to explain the purpose of the each method
+
+Usefulness – True
+
+**Tile.vb**
+
+Documentation – Sufficient to explain the purpose of the document, and briefly describes the functions of the methods.
+
+Usefulness – True
+
+**Ship.vb**
+
+Documentation – Sufficient to explain the purpose of the document, and briefly describes the functions of the methods.
+
+Usefulness – True
+
+**Shipname.vb**
+
+Documentation – Does not exist
+
+Usefulness – False
+
+**SeaGridAdapter.vb**
+
+Documentation – Sufficient to explain the purpose of the document, and briefly describes the functions of the methods.
+
+Usefulness – True
+
+**SeaGrid.vb**
+
+Documentation – Sufficient to explain the purpose of the document, and briefly describes the functions of the methods.
+
+Usefulness – True
+
+**ResultOfAttack.vb**
+
+Documentation – Does not have documentation but self-explanatory
+
+Usefulness – ?
+
+**Player.vb**
+
+Documentation – Sufficient to explain the purpose of the document, and briefly describes the functions of the methods.
+
+Usefulness – True
+
+**ISeaGrid.vb**
+
+Documentation – Sufficient to explain the purpose of the document, and briefly describes the functions of the methods.
+
+Usefulness – True
+
+**Direction.vb**
+
+Documentation – Does not have documentation but self-explanatory
+
+Usefulness – ?
+
+**BattleShipsGames.vb**
+
+Documentation – Sufficient to explain the purpose of the document, and briefly describes the functions of the methods.
+
+Usefulness – True
+
+### SRC Folder
+
+**DeploymentController.vb**
+
+Documentation – Sufficient to explain the purpose of the document, and briefly describes the functions of the methods. Goes into more detail where necessary
+
+Usefulness - True
+
+**DiscoveryController.vb**
+
+Documentation – Sufficient to explain the purpose of the document, and briefly describes the functions of the methods. Goes into more detail where necessary
+
+Usefulness - True
+
+**EndingGameController.vb**
+Documentation – Sufficient to explain the purpose of the document, and briefly describes the functions of the methods. Goes into more detail where necessary
+
+Usefulness – True
+
+**GameController.vb**
+
+Documentation – Sufficient to explain the purpose of the document, and briefly describes the functions of the methods. Goes into more detail where necessary
+
+Usefulness – True
+
+**GameLogic.vb**
+
+Documentation – None but file small enough that code is self-explanatory
+
+Usefulness – N/A
+
+**GameResources.vb**
+
+Documentation – Sufficient to explain the purpose of the document, and briefly describes the functions of the methods. Goes into more detail where necessary
+
+Usefulness - True
+
+**GameState.vb**
+
+Documentation – Sufficient to explain the purpose of the document, and briefly describes the functions of the methods. Goes into more detail where necessary
+
+Usefulness - True
+
+**HighScoreController.vb**
+
+Documentation – Sufficient to explain the purpose of the document, and briefly describes the functions of the methods. Goes into more detail where necessary
+
+Usefulness - True
+
+**MenuControlelr.vb**
+
+Documentation – Sufficient to explain the purpose of the document, and briefly describes the functions of the methods. Goes into more detail where necessary
+
+Usefulness - True
+
+**UtilityFunctions.vb**
+
+Documentation – Sufficient to explain the purpose of the document, and briefly describes the functions of the methods. Goes into more detail where necessary
+
+Usefulness - True
+
+
