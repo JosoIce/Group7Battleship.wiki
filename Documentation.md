@@ -179,10 +179,10 @@ This file is the class for the more difficult AI player. It inherits from the AI
 
 Methods:
 
-- GenerateCoords \&lt;\&lt;override\&gt;\&gt;
+- GenerateCoords &lt;&lt;override&gt;&gt;
 - TargetCoords
 - SearchCoords
-- ProcessShot \&lt;\&lt;override\&gt;\&gt;
+- ProcessShot &lt;&lt;override&gt;&gt;
 - ProcessDestroy (Processes the fact that enemy ships are destroyed)
 - RemoveShotsAround (Removes the planned shots around ships that were destroyed)
 - ProcessHit
@@ -195,10 +195,10 @@ This is another variant of AIPlayer, that is slightly more intelligent than its 
 
 Methods:
 
-- GenerateCoords \&lt;\&lt;override\&gt;\&gt;
+- GenerateCoords &lt;&lt;override&gt;&gt;
 - TargetCoords
 - SearchCoords
-- ProcessShot \&lt;\&lt;override\&gt;\&gt;
+- ProcessShot &lt;&lt;override&gt;&gt;
 - AddTarget
 
 **AIOption.vb**
@@ -211,9 +211,9 @@ This is the easy version of the AI, and is what all the other AI levels inherit 
 
 Methods:
 
-- GenerateCoords \&lt;\&lt;abstract\&gt;\&gt;
-- ProcessShot \&lt;\&lt;abstract\&gt;\&gt;
-- Attack \&lt;\&lt;override\&gt;\&gt;
+- GenerateCoords &lt;&lt;abstract&gt;&gt;
+- ProcessShot &lt;&lt;abstract&gt;&gt;
+- Attack &lt;&lt;override&gt;&gt;
 - Delay
 
 **AttackResult.vb**
